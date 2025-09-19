@@ -1,0 +1,131 @@
+*{
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: #f9f9f9;
+  color: black;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #2b3647;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 14;
+}
+
+.cabecalho{
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+.logo{
+  height: 50px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  margin-left: auto;
+}
+
+nav li{
+  margin-right: 20px;
+}
+
+nav a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: #04aaff;
+}
+
+header{
+  height: 350px;
+  background: url(imagens/leodavinci.jpeg)center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  margin-top: 70px;
+}
+
+.ativo{ 
+  color: #04aaff;
+}
+
+.cursos-img {
+  width: 50%;     
+  height: 50% ;     
+}
+
+header h1{
+  font-size: 40px;
+}
+
+header p{
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+main{
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.card {
+  display: inline-block; 
+  width: 250px; 
+  margin: 15px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  text-align: center;
+  vertical-align: top;
+}
+
+
+.card:hover{
+  transform: scale(1.01);
+}
+
+.card img {
+  border-radius: 50%;
+  width: 50%;
+  height: 50%;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #2b3647;
+  font-size: 24px;
+}
+
+.card a {
+  text-decoration: none; 
+  color: black;     
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  background: #2b3647;
+  color: #ddd;
+  font-size: 14px;
+}

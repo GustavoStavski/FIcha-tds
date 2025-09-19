@@ -1,0 +1,170 @@
+*{
+    font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: #f9f9f9;
+  color: black;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #2b3647;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.cabecalho{
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+.logo{
+  height: 50px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  margin-left: auto;
+}
+
+nav li{
+  margin-right: 20px;
+}
+
+nav a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: #04aaff;
+}
+
+header{
+  height: 350px;
+  background: url(imagens/leodavinci.jpeg) center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  margin-top: 70px;
+}
+
+.ativo{ /*quando estiver na pagina*/
+  color: #04aaff;
+}
+
+header h1{
+  font-size: 40px;
+  font-weight: 700;
+}
+
+header p{
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+h2{
+  color:#2b3647
+}
+
+.secao{
+  background: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+}
+
+fieldset{
+  background: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+}
+
+legend{
+  font-weight: 600;
+  font-size: 18px;
+  color: #2b3647;
+  padding: 0 8px;
+}
+
+label{
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+table{
+	margin: 20px 0 40px;
+
+}
+
+thead{
+	background: #2b3647;
+	color: white;
+	font-weight: bold;
+}
+
+td, th{ 
+	border: 1px solid #2b3647;  /*muda a linha (mais fina)*/
+	padding: 8px 15px;
+}
+
+.input-padrao{
+	display: block;
+	margin: 0 0 20px;
+	padding: 10px 25px;
+	width: 50%;
+}
+
+.enviar{ 
+	width: 100%;
+	padding: 15px 0;
+  text-align: center;
+	margin-left: 10px;
+	background-color: #2b3647;
+	color: #ffffff;
+	font-size: 18px;
+	font-weight: bold;
+	border: none;
+	border-radius: 20px;
+	transition: 1s all;
+	cursor: pointer;
+}
+
+.enviar:hover{
+	background: #1a2433;
+	transform: scale(1.05);
+}
+
+.enviar:active{
+  transform: scale(0.95);
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  background: #2b3647;
+  color: #ffffff;
+  margin-top: 40px;
+  font-size: 14px;
+}

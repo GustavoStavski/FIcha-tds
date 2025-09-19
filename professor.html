@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>CCMLV - Início</title>
+  <link rel="stylesheet" href="professor.css">
+  <link rel="shortcut icon" type="image/ico" href="imagens/logo-ccm.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="cabecalho">
+
+      <img src="imagens/logo-ccm.png" class="logo">
+
+      <ul class="nav-links">
+        <li><a href="inicio.html">Início</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="professor.html" class="ativo">Professor</a></li>
+      </ul>
+    
+    </div>
+    
+  </nav>
+
+  <header>
+
+    <div>
+
+      <h1>Colégio Civico Militar Leonardo da Vinci</h1>
+      <p>Ficha de pontuação para cursos integrados ao ensino médio e formação de docentes</p>
+
+    </div>
+
+  </header>
+</body>
+
+    <main>
+
+      <div class="secao">
+        <h2>INSCRIÇÃO CURSO DE ADMINISTRAÇÃO</h1>
+        <p>NÚMERO DA INSCRIÇÃO: #12</p>
+        <p>NOME DO(A) CANDIDATO(A): Mariana de Souza</p>
+        <p>CGM: 1234567890</p>
+        <p>TURNO: Manhã</p>
+      </div>
+
+      <fieldset>
+        <legend>Beneficiário de programas federais de transferência de renda</legend>
+        <label>
+          <input type="radio" name="beneficiario" value="nao"> Não (Valor = 0)
+        </label><br>
+        <label>
+          <input type="radio" name="beneficiario" value="sim"> Sim – Informar o Número NIS (Valor = 10)
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Origem Escolar</legend>
+        <label>
+          <input type="radio" name="origem" value="publica"> Ensino Fundamental integralmente na Rede Pública ou bolsista integral da Rede Particular (Valor = 85)
+        </label><br>
+        <label>
+          <input type="radio" name="origem" value="parcial1"> Parcialmente Rede Pública, no máx. 1 ano na Rede Particular ou bolsista parcial (Valor = 80)
+        </label><br>
+        <label>
+          <input type="radio" name="origem" value="parcial2"> Parcialmente Rede Pública, entre 2 e 3 anos na Rede Particular (Valor = 75)
+        </label><br>
+        <label>
+          <input type="radio" name="origem" value="particular"> Ensino Fundamental integralmente na Rede Particular (Valor = 70)
+        </label>
+      </fieldset>
+
+      <table class="secao">
+        <thead>
+          <tr>
+            <th>Disciplinas</th>
+            <th>6º Ano</th>
+            <th>7º Ano</th>
+            <th>8º Ano</th>
+            <th>9º Ano</th>
+            <th>Média Aritmética</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Língua Portuguesa</td>
+              <td>79</td>
+              <td>90</td>
+              <td>86</td>
+              <td>88</td>
+              <td>85</td>
+          </tr>
+          <tr>
+            <td>Matemática</td>
+              <td>81</td>
+              <td>76</td>
+              <td>62</td>
+              <td>93</td>
+              <td>78</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="secao">
+        <p>Média Aritmética das disciplinas - Final (0 à 100): <strong>81!</strong></p>
+      </div>
+
+      <form class="secao">
+        
+				<label for="pb-oe">Pontuação de Beneficiário + Origem Escolar:</label>
+				<input type="number" id="pb-oe" class="input-padrao" required>
+
+        <label for="entrevista">Entrevista (quando aplicada) - Valor de 0 a 100:</label>
+				<input type="number" id="entrevista" class="input-padrao">
+
+        <label for="total"><strong>Total geral da pontuação:</strong></label>
+				<input type="number" id="total" class="input-padrao">
+
+        <input type="submit" value="Enviar Pontuação" class="enviar">
+
+      </form>
+
+    </main>
+
+  <footer>
+    <p>© 2025 - CCMLV | Desenvolvido por Vanessa M. e Gustavo M.</p>
+  </footer>
+</html>
+  

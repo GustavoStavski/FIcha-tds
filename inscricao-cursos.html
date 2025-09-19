@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>CCMLV - Início</title>
+  <link rel="stylesheet" href="incricao-cursos.css">
+  <link rel="shortcut icon" type="image/ico" href="imagens/logo-ccm.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="cabecalho">
+
+      <img src="imagens/logo-ccm.png" class="logo">
+
+      <ul class="nav-links">
+        <li><a href="inicio.html">Início</a></li>
+        <li><a href="cursos.html" class="ativo">Cursos</a></li>
+        <li><a href="professor.html">Professor</a></li>
+      </ul>
+    
+    </div>
+    
+  </nav>
+
+  <header>
+
+    <div>
+
+      <h1>Colégio Civico Militar Leonardo da Vinci</h1>
+      <p>Faça sua inscrição aqui!</p>
+
+    </div>
+
+  </header>
+
+  <main>
+    <div class="formulario">
+      <h2>Preencha os dados do aluno:</h2>
+
+        <label for="nomecompleto">Nome Completo:</label>
+        <input type="text" id="nomecompleto" class="input-padrao" required>
+
+        <label for="rg">RG:</label>
+        <input type="number" id="rg" class="input-padrao required" required>
+
+        <label for="cpf">CPF:</label>
+        <input type="number" id="cpf" class="input-padrao" required>
+
+        <label for="uf">UF:</label>
+        <input type="text" id="uf" class="input-padrao" required>
+
+        <label for="municipio">Município:</label>
+        <input type="text" id="municipio" class="input-padrao" required>
+
+        <label for="bairro">Bairro:</label>
+        <input type="text" id="bairro" class="input-padrao" required>
+
+        <label for="endereco">Endereço:</label>
+        <input type="text" id="endereco" class="input-padrao" required>
+
+        <label for="numero_casa">Número da Casa:</label>
+        <input type="text" id="municipio" class="input-padrao">
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" class="input-padrao" required placeholder="(XX) XXXXX-XXXX">
+
+        <label for="telefone2">Telefone Reserva:</label>
+        <input type="tel" id="telefone2" class="input-padrao" required placeholder="(XX) XXXXX-XXXX">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" class="input-padrao required" required placeholder="seuemail@dominio.com">
+
+        <p> ANEXE A BAIXO OS SEGUINTES DOCUMENTOS:</p><br>
+        <ul>
+          <li>Hístorico escolar até o 8º ano e boletim do 9º ano;</li>
+          <li>Certidão de Nascimento;</li>
+          <li>RG e CPF;</li>
+          <li>Conta de luz do último mês (COPEL) ou água (SANEPAR);</li>
+          <li>Declaração de Vacinação (emitida pelo Posto de Saúde);</li>
+          <li>Número do Cartão NIS (se tiver Auxílio Brasil);</li>
+          <li>RG e CPF do(a) responsável.</li>
+
+        </ul>
+        <input type="file"accept=".pdf,.jpg,.png" multiple  class="input">
+
+
+        <input type="submit" value="Enviar Inscrição" class="enviar">
+
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p class="copyright">© 2025 - CCMLV | Desenvolvido por Vanessa M. e Gustavo M.</p>
+  </footer>
+</body>
+</html>
